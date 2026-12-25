@@ -2,7 +2,7 @@ class Storage {
   constructor() {
     this.city;
     this.country;
-    this.defaultCity = 'Adelaide';
+    this.defaultCity = 'Brisbane';
     this.defautCountry = 'AU';
   }
 
